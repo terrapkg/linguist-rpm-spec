@@ -527,7 +527,7 @@
         'name': 'entity.name.section.rpm-spec'
       }
       {
-        'begin': '^(%(?:filetriggerin|filetriggerun|filetriggerpostun|pretrans|preuntrans|preun|prep|pretrans|pre|posttrans|postuntrans|postun|post|packagepreun|transfiletriggerin|transfiletriggerpostun|transfiletriggerun|triggerprein|triggerin|triggerun|triggerpostun))',
+        'begin': '^(%(?:filetriggerin|filetriggerun|filetriggerpostun|preuntrans|preun|prep|pretrans|pre|posttrans|postuntrans|postun|post|packagepreun|transfiletriggerin|transfiletriggerpostun|transfiletriggerun|triggerprein|triggerin|triggerun|triggerpostun))',
         'beginCaptures':
           '1':
               'name': 'entity.name.section.rpm-spec',
