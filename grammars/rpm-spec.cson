@@ -594,7 +594,7 @@
     'patterns': [
       {
         'match': '[0-9]+',
-        'name': 'contstant.numeric.rpm-spec'
+        'name': 'constant.numeric.rpm-spec'
       }
     ]
   'commands':
