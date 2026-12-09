@@ -72,7 +72,7 @@ describe 'RPMSpec grammar', ->
   it 'tokenizes numbers', ->
     {tokens} = grammar.tokenizeLine('1234')
     expect(tokens[0]).toEqual value: '1234', scopes: ['source.rpm-spec',
-     'contstant.numeric.rpm-spec']
+     'constant.numeric.rpm-spec']
 
   it 'tokenizes operators', ->
     {tokens} = grammar.tokenizeLine('>=')
